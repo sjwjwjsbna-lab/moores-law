@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مجسّمات قانون مور</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 40px 20px;
+      background: #080b10;
+      color: #edf3f8;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    h1 { color: #52bfff; }
+
+    .intro {
+      max-width: 650px;
+      margin: 0 auto 35px;
+      color: #a6b3bf;
+      line-height: 1.8;
+    }
+
+    .gallery {
+      max-width: 1000px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      min-height: 250px;
+      padding: 20px;
+      border: 1px solid #263746;
+      background: #101720;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .object {
+      width: 110px;
+      height: 110px;
+      margin: 20px auto;
+      position: relative;
+      display: grid;
+      place-items: center;
+      color: #52bfff;
+      border: 2px solid #52bfff;
+      background: linear-gradient(145deg, #253746, #0b1118);
+      box-shadow: 0 0 25px #1c679055;
+      font: bold 14px monospace;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .card h2 {
+      margin: 8px 0;
+      font-size: 16px;
+    }
+
+    .card p {
+      margin: 0;
+      color: #9baab7;
+      font-size: 12px;
+      line-height: 1.7;
+    }
+
+    /* الترانزستور */
+    .transistor {
+      width: 100px;
+      height: 70px;
+      border-radius: 8px;
+    }
+
+    .transistor::before,
+    .transistor::after {
+      content: "";
+      position: absolute;
+      background: #b7c8d4;
+    }
+
+    .transistor::before {
+      width: 8px;
+      height: 35px;
+      top: -30px;
+      left: 44px;
+    }
+
+    .transistor::after {
+      width: 45px;
+      height: 6px;
+      bottom: 12px;
+      left: 26px;
+      background: #52bfff;
+    }
+
+    /* تصور توضيحي للتسرّب الكمومي */
+    .quantum {
+      border-radius: 50%;
+      background: radial-gradient(circle, #52bfff 0 8%, #164569 10% 25%, #101720 65%);
+      box-shadow: 0 0 20px #52bfff88, inset 0 0 25px #52bfff55;
+    }
+
+    .quantum::before,
+    .quantum::after {
+      content: "";
+      position: absolute;
+      width: 145px;
+      height: 2px;
+      background: #52bfff;
+      opacity: .65;
+      transform: rotate(35deg);
+    }
+
+    .quantum::after { transform: rotate(-35deg); }
+
+    /* تصوّر حدود المواد والمقياس */
+    .atom {
+      border-radius: 50%;
+      background: radial-gradient(circle, #52bfff 0 8px, transparent 9px);
+    }
+
+    .atom::before,
+    .atom::after {
+      content: "";
+      position: absolute;
+      width: 90px;
+      height: 35px;
+      border: 1px solid #52bfff;
+      border-radius: 50%;
+      transform: rotate(45deg);
+    }
+
+    .atom::after { transform: rotate(-45deg); }
+
+    /* الحرارة */
+    .heat {
+      border: 0;
+      background: repeating-linear-gradient(90deg, #ff7048 0 10px, #ffb04a 10px 20px, #19212b 20px 28px);
+      clip-path: polygon(50% 0, 62% 35%, 80% 13%, 75% 52%, 100% 40%, 82% 100%, 18% 100%, 0 50%, 27% 60%, 22% 20%, 42% 42%);
+      filter: drop-shadow(0 0 14px #ff7048aa);
+    }
+
+    /* نقل البيانات */
+    .data {
+      border-radius: 50%;
+      background: repeating-conic-gradient(#52bfff 0 8deg, #101720 8deg 20deg);
+    }
+
+    .data::after {
+      content: "↔";
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background: #101720;
+      border: 1px solid #52bfff;
+      border-radius: 50%;
+      width: 38px;
+      height: 38px;
+      margin: auto;
+      font-size: 22px;
+    }
+
+    /* CPU */
+    .cpu {
+      transform: rotate(45deg);
+    }
+
+    .cpu span { transform: rotate(-45deg); }
+
+    /* GPU */
+    .gpu {
+      border-radius: 50%;
+      background: repeating-conic-gradient(#52bfff 0 12deg, #10202b 12deg 28deg);
+    }
+
+    .gpu span {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border: 1px solid #52bfff;
+      border-radius: 50%;
+      background: #101720;
+    }
+
+    /* TPU */
+    .tpu {
+      clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+    }
+
+    /* خادم مركز البيانات */
+    .server {
+      width: 75px;
+      height: 130px;
+      background: repeating-linear-gradient(#172a37 0 20px, #52bfff 21px 23px);
+    }
+
+    /* الذاكرة */
+    .memory {
+      width: 135px;
+      height: 55px;
+      background: repeating-linear-gradient(90deg, #10202b 0 18px, #52bfff 19px 22px);
+    }
+
+    /* التصنيع والتكلفة */
+    .wafer {
+      border-radius: 50%;
+      background:
+        linear-gradient(90deg, transparent 49%, #52bfff 50%, transparent 51%),
+        linear-gradient(0deg, transparent 49%, #52bfff 50%, transparent 51%),
+        radial-gradient(circle, #1b3342, #0b1118);
+      background-size: 25px 25px, 25px 25px, auto;
+    }
+
+    .back {
+      display: inline-block;
+      margin-top: 35px;
+      padding: 12px 18px;
+      background: #52bfff;
+      color: #081018;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    @keyframes float {
+      0%, 100% { translate: 0 0; }
+      50% { translate: 0 -8px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .object { animation: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <h1>مجسّمات موضوعات قانون مور</h1>
+  <p class="intro">
+    نماذج مرئية مبسطة لمفاهيم الموقع. بعض الرسوم، مثل التسرّب الكمومي والذرات،
+    توضيحية وليست محاكاة أو مقياسًا حقيقيًا.
+  </p>
+
+  <main class="gallery">
+    <article class="card">
+      <div class="object transistor">MOS</div>
+      <h2>الترانزستور</h2>
+      <p>مفتاح إلكتروني صغير يُستخدم لبناء الدارات الرقمية.</p>
+    </article>
+
+    <article class="card">
+      <div class="object quantum"></div>
+      <h2>التسرّب الكمومي</h2>
+      <p>تصوّر توضيحي لاحتمال عبور الجسيمات حاجزًا صغيرًا بفعل التأثيرات الكمومية.</p>
+    </article>
+
+    <article class="card">
+      <div class="object atom"></div>
+      <h2>الحدود الفيزيائية</h2>
+      <p>كلما صغرت الأبعاد، صار لسلوك المادة والتأثيرات الكمومية دور أكبر.</p>
+    </article>
+
+    <article class="card">
+      <div class="object heat"></div>
+      <h2>الطاقة والحرارة</h2>
+      <p>تستهلك الدارات الطاقة، ويتحول جزء منها إلى حرارة تحتاج إلى التبريد.</p>
+    </article>
+
+    <article class="card">
+      <div class="object data"></div>
+      <h2>نقل البيانات</h2>
+      <p>تحتاج المعالجات إلى نقل البيانات بينها وبين الذاكرة وبقية النظام.</p>
+    </article>
+
+    <article class="card">
+      <div class="object cpu"><span>CPU</span></div>
+      <h2>CPU</h2>
+      <p>معالج عام مرن لمجموعة واسعة من المهام.</p>
+    </article>
+
+    <article class="card">
+      <div class="object gpu"><span>GPU</span></div>
+      <h2>GPU</h2>
+      <p>معالج مناسب لكثير من المهام التي يمكن تنفيذها بالتوازي.</p>
+    </article>
+
+    <article class="card">
+      <div class="object tpu">TPU</div>
+      <h2>TPU</h2>
+      <p>مسرّع متخصص صُمم لتسريع عمليات تعلم الآلة.</p>
+    </article>
+
+    <article class="card">
+      <div class="object server">RACK</div>
+      <h2>مركز البيانات</h2>
+      <p>تعمل الخوادم والشبكات والطاقة والتبريد كنظام واحد.</p>
+    </article>
+
+    <article class="card">
+      <div class="object memory">RAM</div>
+      <h2>الذاكرة</h2>
+      <p>تخزن البيانات التي يحتاج إليها المعالج أثناء تنفيذ المهام.</p>
+    </article>
+
+    <article class="card">
+      <div class="object wafer">CHIP</div>
+      <h2>تصنيع الشرائح</h2>
+      <p>يتطلب إنتاج الشرائح معدات وعمليات دقيقة ومعقدة.</p>
+    </article>
+  </main>
+
+  <a class="back" href="index.html">العودة إلى الموقع</a>
+</body>
+</html>

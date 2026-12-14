@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="عرض تفاعلي عن قانون مور ومستقبل المعالجات">
+  <title>قانون مور | إلى أين يتجه الحوسبة؟</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Moore's Law">
+      <span class="brand-mark">M<span>²</span></span>
+      <span class="brand-name" data-en="MOORE / NEXT" data-ar="مور / المستقبل">مور / المستقبل</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#law" data-en="The law" data-ar="القانون">القانون</a>
+      <a href="#evolution" data-en="Evolution" data-ar="التطور">التطور</a>
+      <a href="#limits" data-en="Limits" data-ar="الحدود">الحدود</a>
+      <a href="#compute" data-en="Compute" data-ar="الحوسبة">الحوسبة</a>
+    </nav>
+
+    <div class="top-actions">
+    
+<a class="models-button" href="models.html">
+  <span data-en="3D Models" data-ar="المجسّمات">المجسّمات</span>
+  <span>↗</span>
+</a>
+      <button class="control-button" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+      <button class="control-button theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme">
+        <span id="themeIcon">☼</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero page-section" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="live-dot"></span><span data-en="A question about the future of computing" data-ar="سؤال عن مستقبل الحوسبة">سؤال عن مستقبل الحوسبة</span></p>
+        <h1 data-en="Will computers<br>ever have <em>no limits?</em>" data-ar="هل تصبح الحواسيب<br>بلا <em>حدود يومًا؟</em>">هل تصبح الحواسيب<br>بلا <em>حدود يومًا؟</em></h1>
+        <p class="hero-lede" data-en="Moore’s Law once gave the industry a steady beat. Today, the more interesting story is how computing keeps advancing as the old rhythm becomes harder to sustain." data-ar="منح قانون مور صناعة التقنية إيقاعًا متوقعًا لعقود. واليوم، تكمن القصة الأهم في كيفية استمرار الحوسبة في التقدم مع صعوبة الحفاظ على ذلك الإيقاع.">منح قانون مور صناعة التقنية إيقاعًا متوقعًا لعقود. واليوم، تكمن القصة الأهم في كيفية استمرار الحوسبة في التقدم مع صعوبة الحفاظ على ذلك الإيقاع.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#central-question">
+            <span data-en="Explore the question" data-ar="اكتشف الإجابة">اكتشف الإجابة</span>
+            <span class="button-arrow">↙</span>
+          </a>
+          <span class="scroll-note" data-en="SCROLL TO EXPLORE" data-ar="مرّر للاستكشاف">مرّر للاستكشاف</span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="chip-orbit orbit-a"></div>
+        <div class="chip-orbit orbit-b"></div>
+        <div class="chip-core">
+          <div class="chip-grid"></div>
+          <span class="chip-label">SILICON<br><b>∞</b></span>
+        </div>
+        <span class="orbit-tag tag-top">TRANSISTORS</span>
+        <span class="orbit-tag tag-bottom">ENERGY / HEAT</span>
+        <span class="hero-coordinate">37° 23' 18.4"N<br>TECH FRONTIER</span>
+        <div class="hero-counter"><span>01</span><i></i><span>04</span></div>
+      </div>
+      <div class="hero-bottom">
+        <span data-en="A field guide to Moore’s Law" data-ar="دليل تفاعلي إلى قانون مور">دليل تفاعلي إلى قانون مور</span>
+        <span class="mono">CHAPTER 01 — 04</span>
+      </div>
+    </section>
+
+    <section class="central-section page-section" id="central-question">
+      <div class="section-kicker reveal"><span>01</span><span data-en="THE CENTRAL QUESTION" data-ar="السؤال المحوري">السؤال المحوري</span></div>
+      <div class="question-layout">
+        <div class="question-title reveal">
+          <h2 data-en="If transistors keep shrinking, why can’t we just make computers infinitely powerful?" data-ar="إذا كانت الترانزستورات تصغر باستمرار، فلماذا لا تصبح الحواسيب أقوى بلا نهاية؟">إذا كانت الترانزستورات تصغر باستمرار، فلماذا لا تصبح الحواسيب أقوى بلا نهاية؟</h2>
+          <div class="question-mark">?</div>
+        </div>
+        <div class="answer-card reveal">
+          <div class="answer-top"><span class="answer-icon">↗</span><span data-en="THE SHORT ANSWER" data-ar="الإجابة المختصرة">الإجابة المختصرة</span></div>
+          <p data-en="Because computing is not limited by transistor count alone. Tiny components still need energy, generate heat, move data, and fit within the limits of materials and manufacturing." data-ar="لأن الحوسبة لا يحددها عدد الترانزستورات وحده. فالمكوّنات الصغيرة تحتاج إلى الطاقة، وتولّد الحرارة، وتنقل البيانات، وتظل مقيدة بحدود المواد وطرق التصنيع.">لأن الحوسبة لا يحددها عدد الترانزستورات وحده. فالمكوّنات الصغيرة تحتاج إلى الطاقة، وتولّد الحرارة، وتنقل البيانات، وتظل مقيدة بحدود المواد وطرق التصنيع.</p>
+          <div class="answer-highlight" data-en="The surprising part: progress can continue without endlessly shrinking a single chip." data-ar="المفاجأة: يمكن للحوسبة أن تتقدم حتى من دون تصغير شريحة واحدة إلى ما لا نهاية.">المفاجأة: يمكن للحوسبة أن تتقدم حتى من دون تصغير شريحة واحدة إلى ما لا نهاية.</div>
+          <a href="#compute" class="text-link"><span data-en="See how" data-ar="اكتشف كيف">اكتشف كيف</span><span>↙</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="law-section page-section" id="law">
+      <div class="section-kicker reveal"><span>02</span><span data-en="THE IDEA" data-ar="الفكرة">الفكرة</span></div>
+      <div class="law-layout">
+        <div class="law-copy reveal">
+          <p class="eyebrow" data-en="AN OBSERVATION, NOT A LAW OF NATURE" data-ar="ملاحظة صناعية، وليست قانونًا طبيعيًا">ملاحظة صناعية، وليست قانونًا طبيعيًا</p>
+          <h2 data-en="A prediction that<br>became a <em>roadmap.</em>" data-ar="توقّع تحوّل إلى<br><em>خارطة طريق.</em>">توقّع تحوّل إلى<br><em>خارطة طريق.</em></h2>
+          <p data-en="In 1965, Gordon Moore described a trend: the number of components on an integrated circuit had been rising rapidly. He initially projected a yearly doubling; in 1975, he revised the pace to roughly every two years." data-ar="في عام 1965، وصف غوردون مور اتجاهًا متسارعًا لزيادة عدد المكوّنات على الدارة المتكاملة. وتوقّع في البداية تضاعف العدد سنويًا، ثم عدّل تقديره عام 1975 ليصبح التضاعف كل عامين تقريبًا.">في عام 1965، وصف غوردون مور اتجاهًا متسارعًا لزيادة عدد المكوّنات على الدارة المتكاملة. وتوقّع في البداية تضاعف العدد سنويًا، ثم عدّل تقديره عام 1975 ليصبح التضاعف كل عامين تقريبًا.</p>
+          <p data-en="The familiar phrase “Moore’s Law” describes this industry trend. It is not a physical law, and it does not promise that every chip becomes twice as fast." data-ar="يصف تعبير «قانون مور» هذا الاتجاه في صناعة أشباه الموصلات. لكنه ليس قانونًا فيزيائيًا، ولا يعني أن كل معالج سيصبح أسرع بمرتين.">يصف تعبير «قانون مور» هذا الاتجاه في صناعة أشباه الموصلات. لكنه ليس قانونًا فيزيائيًا، ولا يعني أن كل معالج سيصبح أسرع بمرتين.</p>
+          <a class="source-link" href="https://www.intel.com/content/www/us/en/newsroom/resources/moores-law.html" target="_blank" rel="noreferrer"><span data-en="Source: Intel — Moore’s Law" data-ar="المصدر: إنتل — قانون مور">المصدر: إنتل — قانون مور</span><span>↗</span></a>
+        </div>
+
+        <div class="law-demo reveal">
+          <div class="demo-head">
+            <div><span class="demo-label" data-en="EXPONENTIAL GROWTH, IN THEORY" data-ar="نمو أُسّي، من الناحية النظرية">نمو أُسّي، من الناحية النظرية</span><strong id="yearValue">1975</strong></div>
+            <span class="demo-chip">×2 / 2Y</span>
+          </div>
+          <div class="chart-wrap">
+            <div class="chart-y-labels"><span>128×</span><span>32×</span><span>8×</span><span>2×</span><span>1×</span></div>
+            <div class="chart-area">
+              <div class="chart-gridlines"><i></i><i></i><i></i><i></i><i></i></div>
+              <svg class="growth-chart" viewBox="0 0 600 300" preserveAspectRatio="none" role="img" aria-label="Illustrative exponential growth chart">
+                <defs>
+                  <linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1">
+                    <stop offset="0%" stop-color="#50bfff" stop-opacity=".36"/>
+                    <stop offset="100%" stop-color="#50bfff" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <path class="chart-fill" d="M0 270 C80 269 120 267 170 263 S260 248 310 230 S390 195 430 160 S510 93 600 16 L600 300 L0 300 Z"/>
+                <path class="chart-line" d="M0 270 C80 269 120 267 170 263 S260 248 310 230 S390 195 430 160 S510 93 600 16"/>
+                <circle class="chart-point" cx="0" cy="270" r="5"/>
+                <circle class="chart-point" cx="600" cy="16" r="6"/>
+              </svg>
+              <span class="chart-x-start">1975</span><span class="chart-x-end" id="chartYearEnd">2025</span>
+            </div>
+          </div>
+          <div class="range-wrap">
+            <input type="range" id="yearSlider" min="0" max="25" value="0" aria-label="Years since 1975">
+            <div class="range-labels"><span>1975</span><span>2025</span></div>
+          </div>
+          <div class="demo-foot"><span data-en="Illustration of the doubling rule" data-ar="رسم توضيحي لفكرة التضاعف">رسم توضيحي لفكرة التضاعف</span><span id="doublingValue">1×</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline-section page-section" id="evolution">
+      <div class="section-kicker reveal"><span>03</span><span data-en="A CHANGING BLUEPRINT" data-ar="مخطط يتغيّر">مخطط يتغيّر</span></div>
+      <div class="section-heading reveal">
+        <div><p class="eyebrow" data-en="FROM PLANAR TO PARALLEL" data-ar="من الترانزستور المستوي إلى المعالجة المتوازية">من الترانزستور المستوي إلى المعالجة المتوازية</p><h2 data-en="The chip kept<br><em>changing shape.</em>" data-ar="واصلت الشرائح<br><em>تغيير شكلها.</em>">واصلت الشرائح<br><em>تغيير شكلها.</em></h2></div>
+        <p data-en="Progress came from many innovations—not simply smaller dimensions. Select a milestone to see how chip design adapted." data-ar="جاء التقدم من ابتكارات متعددة، لا من تصغير الأبعاد وحده. اختر محطة لترى كيف تكيّف تصميم الشرائح.">جاء التقدم من ابتكارات متعددة، لا من تصغير الأبعاد وحده. اختر محطة لترى كيف تكيّف تصميم الشرائح.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-rail"><span class="timeline-progress" id="timelineProgress"></span></div>
+        <div class="timeline-items">
+          <button class="timeline-item active" data-index="0" type="button">
+            <span class="timeline-year">1960s</span><span class="timeline-dot"></span><span class="timeline-name" data-en="Integrated circuit" data-ar="الدارة المتكاملة">الدارة المتكاملة</span>
+          </button>
+          <button class="timeline-item" data-index="1" type="button">
+            <span class="timeline-year">1970s</span><span class="timeline-dot"></span><span class="timeline-name" data-en="Microprocessor" data-ar="المعالج الدقيق">المعالج الدقيق</span>
+          </button>
+          <button class="timeline-item" data-index="2" type="button">
+            <span class="timeline-year">2000s</span><span class="timeline-dot"></span><span class="timeline-name" data-en="Multicore" data-ar="المعالجة متعددة الأنوية">المعالجة متعددة الأنوية</span>
+          </button>
+          <button class="timeline-item" data-index="3" type="button">
+            <span class="timeline-year">TODAY</span><span class="timeline-dot"></span><span class="timeline-name" data-en="Heterogeneous systems" data-ar="أنظمة متنوعة">أنظمة متنوعة</span>
+          </button>
+        </div>
+        <article class="milestone-card" id="milestoneCard">
+          <div class="milestone-number">01<span>/04</span></div>
+          <div class="milestone-content"><p class="eyebrow" id="milestoneEyebrow">FOUNDATION</p><h3 id="milestoneTitle">تجميع المكوّنات</h3><p id="milestoneText">أتاحت الدارة المتكاملة جمع عناصر إلكترونية متعددة على قطعة واحدة من أشباه الموصلات، لتبدأ مرحلة جديدة في تصميم الأجهزة.</p></div>
+          <div class="milestone-visual"><div class="mini-chip"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b>IC</b></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="limits-section page-section" id="limits">
+      <div class="section-kicker reveal"><span>04</span><span data-en="THE REAL-WORLD CONSTRAINTS" data-ar="قيود العالم الحقيقي">قيود العالم الحقيقي</span></div>
+      <div class="limits-intro reveal">
+        <p class="eyebrow" data-en="WHY THE CURVE CAN’T GO ON FOREVER" data-ar="لماذا لا يستمر المنحنى إلى الأبد؟">لماذا لا يستمر المنحنى إلى الأبد؟</p>
+        <h2 data-en="Physics always<br>gets a <em>vote.</em>" data-ar="للفيزياء دائمًا<br><em>كلمتها.</em>">للفيزياء دائمًا<br><em>كلمتها.</em></h2>
+      </div>
+      <div class="limits-grid">
+        <article class="limit-card reveal">
+          <span class="limit-index">01 / SCALE</span><div class="limit-icon atom-icon">⊙</div>
+          <h3 data-en="Physical scale" data-ar="الحجم الفيزيائي">الحجم الفيزيائي</h3>
+          <p data-en="As features approach very small scales, quantum effects and material behavior become increasingly important. A “process node” label is not a direct measurement of one transistor’s size." data-ar="كلما صغرت الأبعاد، ازدادت أهمية التأثيرات الكمية وسلوك المواد. كما أن اسم «عقدة التصنيع» ليس قياسًا مباشرًا لحجم ترانزستور واحد.">كلما صغرت الأبعاد، ازدادت أهمية التأثيرات الكمية وسلوك المواد. كما أن اسم «عقدة التصنيع» ليس قياسًا مباشرًا لحجم ترانزستور واحد.</p>
+        </article>
+        <article class="limit-card reveal">
+          <span class="limit-index">02 / POWER</span><div class="limit-icon">ϟ</div>
+          <h3 data-en="Power & heat" data-ar="الطاقة والحرارة">الطاقة والحرارة</h3>
+          <p data-en="Switching transistors uses energy, and much of that energy becomes heat. Higher performance is constrained by power delivery and the ability to remove heat." data-ar="يستهلك تبديل الترانزستورات الطاقة، ويتحول جزء كبير منها إلى حرارة. لذلك يرتبط الأداء بقدرة النظام على توفير الطاقة والتخلص من الحرارة.">يستهلك تبديل الترانزستورات الطاقة، ويتحول جزء كبير منها إلى حرارة. لذلك يرتبط الأداء بقدرة النظام على توفير الطاقة والتخلص من الحرارة.</p>
+        </article>
+        <article class="limit-card reveal">
+          <span class="limit-index">03 / DATA</span><div class="limit-icon data-icon">⇄</div>
+          <h3 data-en="Moving data" data-ar="نقل البيانات">نقل البيانات</h3>
+          <p data-en="A processor can spend time and energy waiting for data. Memory, connections, and software all affect how much of its computing capacity is useful." data-ar="قد يقضي المعالج وقتًا وطاقة في انتظار البيانات. تؤثر الذاكرة والاتصالات والبرمجيات في مقدار القدرة الحسابية المستفاد منها فعليًا.">قد يقضي المعالج وقتًا وطاقة في انتظار البيانات. تؤثر الذاكرة والاتصالات والبرمجيات في مقدار القدرة الحسابية المستفاد منها فعليًا.</p>
+        </article>
+        <article class="limit-card reveal">
+          <span class="limit-index">04 / COST</span><div class="limit-icon">⌁</div>
+          <h3 data-en="Manufacturing" data-ar="التصنيع">التصنيع</h3>
+          <p data-en="Leading-edge chip manufacturing requires complex equipment, processes, and investment. More transistors do not automatically mean a cheaper or faster product." data-ar="يتطلب تصنيع الشرائح المتقدمة معدات وعمليات واستثمارات معقدة. زيادة عدد الترانزستورات لا تعني تلقائيًا منتجًا أرخص أو أسرع.">يتطلب تصنيع الشرائح المتقدمة معدات وعمليات واستثمارات معقدة. زيادة عدد الترانزستورات لا تعني تلقائيًا منتجًا أرخص أو أسرع.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="datacenter-section page-section">
+      <div class="datacenter-copy reveal">
+        <div class="section-kicker"><span>05</span><span data-en="BEYOND THE CHIP" data-ar="ما وراء الشريحة">ما وراء الشريحة</span></div>
+        <p class="eyebrow" data-en="THE DATA CENTER IS THE COMPUTER" data-ar="مركز البيانات هو الحاسوب">مركز البيانات هو الحاسوب</p>
+        <h2 data-en="Compute has<br>a <em>footprint.</em>" data-ar="للحوسبة<br><em>بصمة مادية.</em>">للحوسبة<br><em>بصمة مادية.</em></h2>
+        <p data-en="Large-scale computing depends on more than processors: servers, networking, storage, power systems, and cooling all have to work together. Efficiency is a whole-system challenge." data-ar="تعتمد الحوسبة واسعة النطاق على أكثر من المعالجات: فالخوادم والشبكات والتخزين وأنظمة الطاقة والتبريد تعمل معًا. لذلك، الكفاءة تحدٍّ يشمل النظام بأكمله.">تعتمد الحوسبة واسعة النطاق على أكثر من المعالجات: فالخوادم والشبكات والتخزين وأنظمة الطاقة والتبريد تعمل معًا. لذلك، الكفاءة تحدٍّ يشمل النظام بأكمله.</p>
+        <div class="data-facts">
+          <div><span class="fact-icon">⌘</span><span data-en="Servers" data-ar="خوادم">خوادم</span></div>
+          <div><span class="fact-icon">⇄</span><span data-en="Networks" data-ar="شبكات">شبكات</span></div>
+          <div><span class="fact-icon">❄</span><span data-en="Cooling" data-ar="تبريد">تبريد</span></div>
+        </div>
+      </div>
+      <div class="datacenter-visual reveal">
+        <div class="rack rack-one"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="rack rack-two"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="rack rack-three"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="data-lines"></div>
+        <span class="data-caption">SYSTEM LOAD / DISTRIBUTED</span>
+      </div>
+    </section>
+
+    <section class="compute-section page-section" id="compute">
+      <div class="section-kicker reveal"><span>06</span><span data-en="THE RIGHT TOOL FOR THE JOB" data-ar="الأداة المناسبة للمهمة">الأداة المناسبة للمهمة</span></div>
+      <div class="section-heading reveal">
+        <div><p class="eyebrow" data-en="CPU / GPU / TPU" data-ar="CPU / GPU / TPU">CPU / GPU / TPU</p><h2 data-en="Different chips.<br><em>Different strengths.</em>" data-ar="شرائح مختلفة.<br><em>قدرات مختلفة.</em>">شرائح مختلفة.<br><em>قدرات مختلفة.</em></h2></div>
+        <p data-en="These processor types are designed with different goals. The best choice depends on the workload, software, memory, and system." data-ar="صُممت هذه الأنواع من المعالجات لأهداف مختلفة. ويعتمد الاختيار المناسب على طبيعة المهمة والبرمجيات والذاكرة والنظام.">صُممت هذه الأنواع من المعالجات لأهداف مختلفة. ويعتمد الاختيار المناسب على طبيعة المهمة والبرمجيات والذاكرة والنظام.</p>
+      </div>
+      <div class="compute-tabs" role="tablist" aria-label="Processor types">
+        <button class="compute-tab active" type="button" role="tab" aria-selected="true" data-type="cpu">CPU <span>01</span></button>
+        <button class="compute-tab" type="button" role="tab" aria-selected="false" data-type="gpu">GPU <span>02</span></button>
+        <button class="compute-tab" type="button" role="tab" aria-selected="false" data-type="tpu">TPU <span>03</span></button>
+      </div>
+      <article class="compute-panel reveal">
+        <div class="compute-info">
+          <span class="compute-tag" id="computeTag">GENERAL PURPOSE</span>
+          <h3 id="computeTitle">CPU</h3>
+          <p id="computeDescription">معالج للأغراض العامة، مناسب لمجموعة واسعة من المهام ويهتم بالتحكم والتنفيذ المرن للتعليمات.</p>
+          <div class="compute-best"><span data-en="OFTEN USED FOR" data-ar="استخدامات شائعة">استخدامات شائعة</span><strong id="computeBest">أنظمة التشغيل، التطبيقات، وإدارة المهام</strong></div>
+        </div>
+        <div class="compute-visual" id="computeVisual">
+          <div class="processor-diagram cpu-diagram">
+            <div class="diagram-center">CPU</div>
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <span class="diagram-caption" data-en="CONTROL / FLEXIBILITY" data-ar="تحكم / مرونة">تحكم / مرونة</span>
+        </div>
+      </article>
+      <p class="compute-note" data-en="GPUs can accelerate many parallel workloads; TPUs are application-specific accelerators designed for machine-learning operations. Exact capabilities vary by product and generation." data-ar="يمكن لوحدات GPU تسريع كثير من المهام المتوازية، بينما صُممت وحدات TPU لتسريع عمليات تعلم الآلة. وتختلف القدرات الفعلية حسب المنتج والجيل.">يمكن لوحدات GPU تسريع كثير من المهام المتوازية، بينما صُممت وحدات TPU لتسريع عمليات تعلم الآلة. وتختلف القدرات الفعلية حسب المنتج والجيل.</p>
+      <a class="source-link" href="https://docs.cloud.google.com/tpu/docs/system-architecture-tpu-vm" target="_blank" rel="noreferrer"><span data-en="Source: Google Cloud — TPU architecture" data-ar="المصدر: Google Cloud — بنية TPU">المصدر: Google Cloud — بنية TPU</span><span>↗</span></a>
+    </section>
+
+    <section class="closing-section page-section">
+      <div class="closing-glow"></div>
+      <div class="section-kicker reveal"><span>07</span><span data-en="BACK TO THE QUESTION" data-ar="عودة إلى السؤال">عودة إلى السؤال</span></div>
+      <div class="closing-content reveal">
+        <p class="eyebrow" data-en="SO, WILL COMPUTERS HAVE NO LIMITS?" data-ar="إذًا، هل تصبح الحواسيب بلا حدود؟">إذًا، هل تصبح الحواسيب بلا حدود؟</p>
+        <h2 data-en="No. But the<br>frontier <em>moves.</em>" data-ar="لا. لكن<br><em>حدود الممكن تتغير.</em>">لا. لكن<br><em>حدود الممكن تتغير.</em></h2>
+        <p data-en="The future of computing is less about one chip becoming infinitely small—and more about smarter architectures, specialized processors, better software, and systems designed to use energy wisely." data-ar="مستقبل الحوسبة لا يعتمد على تصغير شريحة واحدة إلى ما لا نهاية، بل على بنى أذكى، ومعالجات متخصصة، وبرمجيات أفضل، وأنظمة تستخدم الطاقة بكفاءة.">مستقبل الحوسبة لا يعتمد على تصغير شريحة واحدة إلى ما لا نهاية، بل على بنى أذكى، ومعالجات متخصصة، وبرمجيات أفضل، وأنظمة تستخدم الطاقة بكفاءة.</p>
+        <a class="primary-button" href="#home"><span data-en="Return to the beginning" data-ar="عد إلى البداية">عد إلى البداية</span><span class="button-arrow">↑</span></a>
+      </div>
+      <footer class="footer">
+        <span>MOORE / NEXT</span>
+        <span data-en="An interactive guide to computing’s changing frontier." data-ar="دليل تفاعلي إلى الحدود المتغيرة للحوسبة.">دليل تفاعلي إلى الحدود المتغيرة للحوسبة.</span>
+        <span class="mono">END OF TRANSMISSION</span>
+      </footer>
+    </section>
+  </main>
+
+  <div class="progress-bar" id="progressBar"></div>
+  <script src="script.js"></script>
+    
+
+</body>
+</html>
